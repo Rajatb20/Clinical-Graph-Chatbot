@@ -1,0 +1,80 @@
+# ===========================================
+# Clinical Graph Chatbot - .dockerignore
+# ===========================================
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Documentation (not needed in container)
+*.md
+!README.md
+docs/
+
+# Environment files (use docker-compose env_file instead)
+.env
+.env.*
+!.env.example
+
+# Archive/Experimental code
+code/
+pract.ipynb
+
+# Data (mount as volume instead)
+data/
+Mimic-hospital/
+Mimic-icu/
+
+# Large binary files
+*.mp4
+*.avi
+*.mov
+*.zip
+*.tar.gz
+*.rar
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+wheels/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore

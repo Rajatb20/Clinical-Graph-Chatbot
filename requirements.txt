@@ -1,0 +1,30 @@
+# ============================================
+# Clinical Graph Chatbot - Requirements
+# ============================================
+
+# LlamaIndex Core
+llama-index>=0.12.0
+llama-index-core>=0.12.0
+
+# LlamaIndex Integrations
+llama-index-graph-stores-neo4j>=0.4.0
+llama-index-vector-stores-neo4jvector>=0.3.0
+llama-index-embeddings-gemini>=0.3.0
+llama-index-llms-gemini>=0.4.0
+
+# Google AI
+google-generativeai>=0.3.0
+
+# Database
+neo4j>=5.0.0
+
+# Web Framework
+streamlit>=1.28.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Utilities
+python-dotenv>=1.0.0
+nest-asyncio>=1.5.0

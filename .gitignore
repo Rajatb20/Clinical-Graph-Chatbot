@@ -1,0 +1,146 @@
+# ===========================================
+# Clinical Graph Chatbot - .gitignore
+# ===========================================
+
+# -------------------------------------------
+# Archive / Experimental Code
+# -------------------------------------------
+code/
+pract.ipynb
+
+# -------------------------------------------
+# Data directories (sensitive medical data)
+# -------------------------------------------
+data/
+Mimic-hospital/
+Mimic-icu/
+datasets/
+*.csv
+*.xlsx
+*.db
+*.sqlite
+
+# -------------------------------------------
+# Large Binary Files
+# -------------------------------------------
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# -------------------------------------------
+# Environment & Secrets
+# -------------------------------------------
+.env
+.env.local
+.env.*.local
+config.yaml
+*.pem
+*.key
+secrets/
+
+# -------------------------------------------
+# Python-generated files
+# -------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+wheels/
+*.egg-info/
+*.egg
+.eggs/
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+
+# -------------------------------------------
+# Virtual environments
+# -------------------------------------------
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+# -------------------------------------------
+# Package managers
+# -------------------------------------------
+uv.lock
+poetry.lock
+Pipfile.lock
+
+# -------------------------------------------
+# IDE specific files
+# -------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# -------------------------------------------
+# OS specific files
+# -------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# -------------------------------------------
+# Jupyter Notebooks
+# -------------------------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# -------------------------------------------
+# Logs and temporary files
+# -------------------------------------------
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# -------------------------------------------
+# Testing
+# -------------------------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# -------------------------------------------
+# Documentation builds
+# -------------------------------------------
+docs/_build/
+site/
+
+# -------------------------------------------
+# Dependencies
+# -------------------------------------------
+node_modules/
+
+# -------------------------------------------
+# Docker
+# -------------------------------------------
+*.log
